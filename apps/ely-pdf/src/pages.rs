@@ -181,6 +181,7 @@ impl PdfView {
                 marks.extend(self.edit_marks(&place, laid.scale, cx));
                 marks.extend(self.region_marks(&place, laid.scale, cx));
                 marks.extend(self.note_marks(&place, laid.scale, cx));
+                marks.extend(self.link_marks(&place, laid.scale, cx));
                 div()
                     .absolute()
                     .left(px(place.x))
